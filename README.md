@@ -58,7 +58,7 @@
 Linux Learning 是一份面向初学者的命令行速查手册，包含常用命令说明、实战练习和自动化脚本，帮助你快速掌握终端操作。
 我们的md查看器可以在所有的设备上查看md文档。
 
-在更多的平台的仓库:
-https://github.com/jjjyu1940/linux-learning
-https://gitcode.com/mcplayer1553880/linux-learning
-https://gitee.com/mcplayer1553880/linux-learning
+## 在更多的平台的仓库:
+- github https://github.com/jjjyu1940/linux-learning
+- gitcode https://gitcode.com/mcplayer1553880/linux-learning
+- gitee https://gitee.com/mcplayer1553880/linux-learning
