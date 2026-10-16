@@ -8,7 +8,7 @@
 [项目开源协议](LICENSE)
 >任何人可以使用
 
-- 要求安卓Chrome151(在此处试验过)REDMI note 8 pro
+- 要求安卓Chrome151(在此处试验过)xiaomi redmi note 8 pro
 - 要求浏览器可以访问存储空间
 
 ----
