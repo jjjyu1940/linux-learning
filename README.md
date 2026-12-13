@@ -25,7 +25,7 @@
 | [08-内核知识](08-内核知识/README.md) | 内核知识学习 |
 | [常用命令用法](more/常用命令用法.MD) | 常用命令大全及用法 |
 | [学习ai编程](more/学习ai) | 学习ai编程的教程. |
-
+| [学习cmd/dos](windows-cmd/README.md) | 用chatgpt生成的dos学习文件. |
 
 ## 快速开始
 
